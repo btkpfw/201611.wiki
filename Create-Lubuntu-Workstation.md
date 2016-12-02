@@ -32,4 +32,14 @@ boot Lubuntu
   * #cd /etc/openvpn
   * #scp -p 60022 root@*.*.*.*:/etc/easy-rsa/keys/ca.crt .
   * #scp -P 60022 root@*.*.*.*:/etc/easy-rsa/keys/Station-[0..20].* .
-  * #cp 
+  * #cp /usr/share/doc/openvpn/examples/sample-config-files/client.conf Station-[0..20].conf
+  * #vi /etc/openvpn/Station-[0..20].conf
+    + tap
+    - tun
+    + tcp
+    - udp
+    > key /etc/openvpn/Station-[0..20].key
+    > cert /etc/openvpn/Station-[0..20].crt
+  * #vi /etc/default/openvpn
+    > Autostart="All"
+  * /etc/init.d/openvpn restart; tail -f /var/log/syslog
