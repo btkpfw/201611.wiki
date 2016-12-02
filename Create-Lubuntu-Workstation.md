@@ -30,6 +30,6 @@ boot Lubuntu
 
 
   * #cd /etc/openvpn
-  * #scp -p 60022 root@185.21.103.189:/etc/easy-rsa/keys/ca.crt .
-  * #scp -P 60022 root@185.21.103.189:/etc/easy-rsa/keys/Station-[0..20].* .
+  * #scp -p 60022 root@*.*.*.*:/etc/easy-rsa/keys/ca.crt .
+  * #scp -P 60022 root@*.*.*.*:/etc/easy-rsa/keys/Station-[0..20].* .
   * #cp 
