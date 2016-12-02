@@ -27,6 +27,7 @@ boot Lubuntu
     - mc
     - openssh-server
     - openssk-client
+    - wireshark
 
 
   * #cd /etc/openvpn
