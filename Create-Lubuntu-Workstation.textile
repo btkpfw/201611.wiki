@@ -21,7 +21,7 @@ boot Lubuntu
     - openvpn
     - libreoffice
       > myspell-de
-    - virtualbox
+    -virtualbox-
       >
     - openvpn
     - mc
@@ -31,6 +31,7 @@ boot Lubuntu
     - x2goclient
     - nmap
     - x11vnc
+    - screen
 
   * #cd /etc/openvpn
   * #scp -P 60022 root@*.*.*.*:/etc/easy-rsa/keys/ca.crt .
