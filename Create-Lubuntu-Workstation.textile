@@ -59,5 +59,10 @@ boot Lubuntu
     Acquire::https::proxy "https://http://192.168.30.199:3128/";
     Acquire::ftp::proxy "ftp://http://192.168.30.199:3128/";
 
+* sudo vi /etc/ntp.conf
+    - all pools
+    + pool 192.168.30.199
+
+
     
   
