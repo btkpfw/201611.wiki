@@ -16,6 +16,7 @@ bootLiveLubuntu
     - Pass: l********n
 boot Lubuntu
   * Software aktualisierungen
+  * synaptic -> Paketquellen -> Partner
   * synaptic -> neu laden -> alle updates installieren
   * synaptic install:
     - openvpn
@@ -32,6 +33,7 @@ boot Lubuntu
     - nmap
     - x11vnc
     - screen
+    - adobe-flashplugin
 
   * #cd /etc/openvpn
   * #scp -P 60022 root@*.*.*.*:/etc/easy-rsa/keys/ca.crt .
