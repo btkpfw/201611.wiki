@@ -1,7 +1,7 @@
 # Remote KPfW
 
 ## AutoInstall
-* Inhalt von [KPfW.ico](https://github.com/btkpfw/201611/files/704399/kpfw.ico.zip) nach ~/tmp entpacken
+* Inhalt von [KPfW.ico](https://github.com/btkpfw/201611/files/704399/kpfw.ico.zip) nach ~/tmp entpacken (b********m)
 * Installscript as root starten
 
 
