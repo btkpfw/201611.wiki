@@ -21,10 +21,12 @@ boot Lubuntu
   * synaptic install:
     - openvpn
     - libreoffice
-      > myspell-de
+    - hunspell-de-de-frami
+    - mythy-de
+    - hyphen-de
+    - libreoffice-help-de
+    - myspell-de-de
     -virtualbox-
-      >
-    - openvpn
     - mc
     - openssh-server
     - openssk-client
@@ -34,14 +36,24 @@ boot Lubuntu
     - x11vnc
     - screen
     - adobe-flashplugin
-    - clawsmail
+    - claws-mail
+    - claws-mail-clamd-plugin
+    - claws-mail-pdf-viewer
     - gimp
+    - gimp-help-de
 
   * synaptic remove
     - abiword
+    - abiword-common
+    - libabiword-3.0
     - gnumeric
-    - slypheed
+    - gnumeric-common
+    - sylpheed
+    - sylpheed-doc
+    - sylpheed-i18n
+    - sylpheed-plugins
 
+  * synaptic AlleAktualisierungen
 
   * #cd /etc/openvpn
   * #scp -P 60022 root@*.*.*.*:/etc/easy-rsa/keys/ca.crt .
