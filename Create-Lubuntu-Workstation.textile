@@ -84,7 +84,8 @@ boot Lubuntu
 * sudo vi /etc/ntp.conf
     - all pools
     + pool 192.168.30.199
+* sudo cp *.desktop /usr/share/applications
+* sudo cp *.png /usr/share/icons
 
-
-    
+* user "kpfw-user" mit autologon und Password "b****-****.**" anlegen
   
