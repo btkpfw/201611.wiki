@@ -88,4 +88,4 @@ boot Lubuntu
 * sudo cp *.png /usr/share/icons
 
 * user "kpfw-user" mit autologon und Password "b****-****.**" anlegen
-  
+    * Userrechte: Desktopbenutzer  
